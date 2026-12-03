@@ -19,7 +19,7 @@ repos:
         args: [--fix=lf]
 
 -   repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v10.15.0
+    rev: v10.16.0
     hooks:
     -   id: eslint
         files: \.js$
@@ -28,7 +28,7 @@ repos:
         -   globals@15.15.0
 
 -   repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.50.0
+    rev: v0.50.1
     hooks:
     -   id: markdownlint
         args: ["--config", ".markdownlint.json"]
