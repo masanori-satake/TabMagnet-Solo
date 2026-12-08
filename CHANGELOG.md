@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.26.7] - 2026-12-08
+
+### English
+
+- Reworked the README into the series-standard bilingual form: badges and a language switcher at the top, then the full English text followed by the full Japanese text with the same sections. The Japanese side is no longer a short summary; it now covers the same ground as the English side, including group sets, the Chromebook and touch notes, and installation from source. Wording was checked against the implementation (manifest permissions, `_locales`, and the side-panel settings). No functional change, and no store submission for this version.
+
+### 日本語
+
+- README をシリーズ標準の二言語形式に整えた。冒頭にバッヂと言語切替を置き、英語全文のあとに同じ節構成の日本語全文を続ける形にした。日本語側は短いまとめではなくなり、グループセット、Chromebook とタッチ操作への配慮、ソースコードからのインストールまで、英語側と同じ内容を載せている。文言は実装（manifest の権限、`_locales`、サイドパネルの設定）と照合した。機能の変更はなく、この版はストアへ提出しない。
+
 ## [1.26.6] - 2026-12-08
 
 ### English
