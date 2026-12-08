@@ -6,7 +6,7 @@
     "message": "TabMagnet"
   },
   "extensionDescription": {
-    "message": "Gather tabs by domain/URL into one window & group in 1 click. Local by default - optional device sync is off unless you turn it on."
+    "message": "Gather tabs by domain/URL into one window & group in 1 click. Local by default (sync optional, off by default)."
   },
   "addCurrentTabTitle": {
     "message": "Register current tab"
