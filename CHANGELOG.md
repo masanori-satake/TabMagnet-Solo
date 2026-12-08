@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.26.8] - 2026-12-09
+
+### English
+
+- Reconciled the canonical store listing text under `store-listing/` with the live store text and recorded the result in its notes: the short-description differences are the intended series standardisation, and while the detailed description in the source of truth is the more accurate one, it lacks points the live text makes (such as Material 3) and differs from the live text, so it is not submission-ready as-is. No functional change, and no store submission for this version.
+
+### 日本語
+
+- ストア掲載文の正本（`store-listing/`）をストア側の現行文と照合し、結果を注記に反映した。短い説明の差異は意図したシリーズ標準化によるもので、詳細説明は正本の方が正確だが、ストア現行文にある Material 3 等の訴求が正本に無く現行文とは異なるため、そのまま提出できる文ではない旨を明記した。機能の変更はなく、この版はストアへ提出しない。
+
 ## [1.26.7] - 2026-12-08
 
 ### English

@@ -1,6 +1,6 @@
 # TabMagnet-Solo - Smart Tab Manager & Domain Organizer
 
-[![version](https://img.shields.io/badge/version-1.26.7-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.26.8-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/lffgddghjafcjpfjdpknhfbonhnkdlmc?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/tabmagnet-solo/lffgddghjafcjpfjdpknhfbonhnkdlmc)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: Local by default](https://img.shields.io/badge/Privacy-Local%20by%20default-brightgreen)](#-privacy--security)
