@@ -4,6 +4,7 @@ import sys
 ALLOWED_FILES = {
     "LICENSE",
     "AGENTS.md",
+    "CHANGELOG.md",
     "package.json",
     "package-lock.json",
     ".gitignore",
