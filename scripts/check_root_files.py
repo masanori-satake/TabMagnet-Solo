@@ -27,6 +27,7 @@ ALLOWED_DIRS = {
     "tests",
     ".Jules",
     ".kiro",
+    "store-listing",
 }
 
 

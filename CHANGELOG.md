@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.26.6] - 2026-12-08
+
+### English
+
+- Added the canonical store listing text under `store-listing/` (`chrome.md` and `edge.md`): name and short description matching `_locales`, detailed descriptions in Japanese and English, category, and privacy-declaration notes. The text was drafted from the README and `_locales` and has not yet been reconciled with the live store listing; that check happens at submission time. The root allowlist now permits `store-listing/`, and the README links to both files. No functional change, and no store submission for this version.
+
+### 日本語
+
+- ストア掲載文の正本を `store-listing/`（`chrome.md` と `edge.md`）に置いた。名前と短い説明（`_locales` と一致）、日英の詳細説明、カテゴリ、プライバシー関連の申告メモを含む。README と `_locales` から起こしたもので、ストア側の現行文とは未照合（照合は提出時に行う）。ルート許可リストに `store-listing/` を追加し、README から両ファイルへリンクした。機能の変更はなく、この版はストアへ提出しない。
+
 ## [1.26.5] - 2026-12-08
 
 ### English
