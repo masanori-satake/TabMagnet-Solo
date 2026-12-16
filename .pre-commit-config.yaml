@@ -19,7 +19,7 @@ repos:
         args: [--fix=lf]
 
 -   repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v10.16.0
+    rev: v10.17.0
     hooks:
     -   id: eslint
         files: \.js$
