@@ -87,4 +87,4 @@ Built with pure vanilla JavaScript and zero external dependencies: lightweight, 
 - データ収集: 開発者による収集・送信はなし。タブの URL は一致判定のためにブラウザ内で読むだけで、外部へ送らない。任意同期を有効にした場合のみ、設定とターゲット情報が `chrome.storage.sync`（Chrome 管理）で同期される。
 - リモートコード: 使用しない（すべてのコードはパッケージ内）。
 - トラッキング / 解析: なし。
-- プライバシーポリシー: リポジトリ内 `projects/web/privacy.html` が原稿。提出時は公開 URL が現行ページを指しているか確認する。
+- プライバシーポリシー: 公開URL `https://masanori-satake.github.io/TabMagnet-Solo/privacy.html`（原稿はリポジトリ内 `projects/web/privacy.html`）。提出時は公開 URL が現行ページを指しているか確認する。

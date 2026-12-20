@@ -16,9 +16,9 @@ const translations = {
     featureLightweight: "High Performance & Reliability",
     featureLightweightText:
       "Zero-dependency design with Pure Vanilla JS. Operates smoothly and stably even in low-memory Chromebooks, touch/tablet modes, and offline or bandwidth-restricted school/office environments.",
-    featureLocal: "Complete Local Execution",
+    featureLocal: "Local by Default",
     featureLocalText:
-      "All data is stored within the browser's chrome.storage.local. No data is ever sent to external servers, protecting your privacy.",
+      "Data is stored in the browser's chrome.storage.local by default. Only if you enable device sync (off by default) is it also kept in chrome.storage.sync; nothing is ever sent to the developer.",
     featureM3: "Material 3 UI",
     featureM3Text:
       "Adopts Google Material 3 (M3) design. Operates comfortably in the side panel for a seamless workflow.",
@@ -44,18 +44,24 @@ const translations = {
     usageGuide: "Usage Guide",
     langEn: "English",
     langJa: "日本語",
-    privacyHeader1: "1. Data Collection and Use",
-    privacyText1:
-      "TabMagnet-Solo collects user-defined URL patterns and group names. All of this data is stored within the user's browser (chrome.storage.local) and is used only to provide the tab aggregation functions of this extension.",
-    privacyHeader2: "2. Data Transmission",
-    privacyText2:
-      "Collected data is never sent to external servers. This extension is designed (Local-Only) not to transmit data over the internet.",
-    privacyHeader3: "3. Third-Party Measurement",
-    privacyText3:
-      "This extension and introduction website do not use any access analysis tools such as Google Analytics or advertising tracking.",
-    privacyHeader4: "4. Data Deletion",
-    privacyText4:
-      "Users can delete all locally stored data by uninstalling the extension or using the delete function within the settings.",
+    privacyMeta: "Target extension: TabMagnet-Solo / Last updated: 2026-12-20 / Developer: masanori-satake",
+    privacyBadge: "Local by default (sync is optional and off by default)",
+    privacyHeader1: "1. Basic policy",
+    privacyText1: "The developer does not collect any user data. TabMagnet-Solo contains no telemetry, analytics, advertising, or tracking, and it makes no external network requests. By default it works entirely on your device; the only communication is the opt-in device sync described in section 3.",
+    privacyHeader2: "2. Data handled and where it is stored",
+    privacyText2: "Your group sets (target names, URL patterns, and group colours), settings, and the titles of protected tab groups are stored in chrome.storage.local on your device. To gather tabs, the extension reads the URLs of open tabs and the titles of tab groups in memory only; your browsing history is not recorded or stored. Settings export/import happens only when you run it, to a JSON file or the clipboard.",
+    privacyHeader3: "3. External transmission",
+    privacyText3: "None by default. Only if you explicitly enable device sync (off by default) are your settings and group sets also stored in chrome.storage.sync, the browser provider's account sync storage, so they can be shared with your other browsers signed in to the same profile. The developer never receives this data, and no other external transmission takes place.",
+    privacyHeader4: "4. Permissions and their purposes",
+    privacyText4: "tabs: to find tabs matching your URL patterns across windows and move, group, discard, or close duplicates as you configured. tabGroups: to create and update the tab groups for your targets and to recognise protected groups. storage: to save settings and group sets in chrome.storage.local, and in chrome.storage.sync only when device sync is enabled. sidePanel: to show the TabMagnet panel in Chrome's side panel.",
+    privacyHeader5: "5. Retention and deletion",
+    privacyText5: "Local data remains until you delete it in the extension, uninstall the extension, or clear the browser's extension data. If device sync is enabled, the synced copy remains in chrome.storage.sync under your browser profile until it is overwritten or deleted through the browser provider's account controls; turning sync off stops further synchronisation from that device.",
+    privacyHeader6: "6. Disclosure to third parties",
+    privacyText6: "The developer does not provide your data to third parties. The only outside service involved is the browser provider's sync storage, and only when you enable device sync.",
+    privacyHeader7: "7. Changes to this policy",
+    privacyText7: "If this policy changes, the updated text will be published on this page with a new last-updated date.",
+    privacyHeader8: "8. Contact",
+    privacyText8: "Questions about privacy are welcome via GitHub Issues:",
     usageHeader1: "1. Registering Targets",
     usageText1:
       "Open the side panel and click 'New Target' or 'From Tab Domain'. Enter a name and URL patterns (e.g., *google.com) to define what tabs should be aggregated.",
@@ -84,9 +90,9 @@ const translations = {
     featureLightweight: "圧倒的な軽さと信頼性",
     featureLightweightText:
       "Pure Vanilla JSによるゼロ依存設計。メモリ制限のあるChromebookや学校・オフィスの帯域制限・オフライン環境、タッチ操作でもスムーズかつ安定して動作します。",
-    featureLocal: "完全ローカル実行",
+    featureLocal: "標準はローカル",
     featureLocalText:
-      "すべてのデータはブラウザ内の chrome.storage.local に保存されます。外部サーバーへの送信は一切行われず、プライバシーを強力に保護します。",
+      "データは標準ではブラウザ内の chrome.storage.local に保存されます。端末間同期を有効にした場合のみ（初期OFF）chrome.storage.sync にも保存され、開発者へ送信されることはありません。",
     featureM3: "Material 3 UI",
     featureM3Text:
       "Google Material 3 (M3) デザインを採用。サイドパネルで作業を邪魔せず、快適に操作できます。",
@@ -112,18 +118,24 @@ const translations = {
     usageGuide: "使い方",
     langEn: "English",
     langJa: "日本語",
-    privacyHeader1: "1. データの収集と利用",
-    privacyText1:
-      "TabMagnet-Solo は、ユーザーが設定したURLパターンおよびグループ名を収集します。これらのデータはすべて利用者のブラウザ内（chrome.storage.local）に保存され、本拡張機能の機能提供のためにのみ利用されます。",
-    privacyHeader2: "2. データの送信",
-    privacyText2:
-      "収集されたデータが外部サーバーに送信されることは一切ありません。本拡張機能は、インターネット経由でのデータ送信を行わない設計（Local-Only）となっています。",
-    privacyHeader3: "3. サードパーティによる計測",
-    privacyText3:
-      "本拡張機能および紹介用ウェブサイトでは、Google Analytics などのアクセス解析ツールや広告トラッキングなどは一切使用していません。",
-    privacyHeader4: "4. データの削除",
-    privacyText4:
-      "利用者は、拡張機能をアンインストールするか、設定内の削除機能を使用することで、ローカルに保存されたすべてのデータを削除することができます。",
+    privacyMeta: "対象拡張機能: TabMagnet-Solo / 最終更新日: 2026-12-20 / 開発者: masanori-satake",
+    privacyBadge: "標準はローカル（同期は任意・初期OFF）",
+    privacyHeader1: "1. 基本方針",
+    privacyText1: "開発者はユーザーデータを一切収集しません。TabMagnet-Solo にはテレメトリ、アクセス解析、広告、追跡の仕組みはなく、外部へのネットワーク通信も行いません。標準ではお使いの端末内だけで動作し、通信は第3節に記した任意の端末間同期だけです。",
+    privacyHeader2: "2. 扱うデータと保存場所",
+    privacyText2: "グループセット（ターゲットの名前、URLパターン、グループの色）、設定、保護対象タブグループの名前は、お使いの端末内の chrome.storage.local に保存されます。タブを集約するため、開いているタブのURLやタブグループの名前をメモリ上でのみ読みます。閲覧履歴が記録・保存されることはありません。設定のエクスポート／インポートは、利用者が実行した場合にのみ、JSONファイルやクリップボードに対して行われます。",
+    privacyHeader3: "3. 外部送信",
+    privacyText3: "標準では一切ありません。利用者が明示的に端末間同期を有効にした場合のみ（初期OFF）、設定とグループセットがブラウザ提供元のアカウント同期ストレージである chrome.storage.sync にも保存され、同じプロフィールでログインしている他のブラウザと共有されます。開発者がこのデータを受け取ることはなく、これ以外の外部送信もありません。",
+    privacyHeader4: "4. 権限の利用目的",
+    privacyText4: "tabs: URLパターンに一致するタブを全ウィンドウから探し、設定に従って移動・グループ化・メモリ解放・重複を閉じるため。tabGroups: ターゲット用のタブグループを作成・更新し、保護対象グループを見分けるため。storage: 設定とグループセットを chrome.storage.local に保存するため（端末間同期を有効にした場合のみ chrome.storage.sync にも保存します）。sidePanel: Chrome のサイドパネルに TabMagnet の画面を表示するため。",
+    privacyHeader5: "5. 保持と削除",
+    privacyText5: "ローカルのデータは、拡張機能内で削除するか、拡張機能をアンインストールするか、ブラウザの拡張機能データを削除するまで残ります。端末間同期を有効にしている場合、同期されたコピーはブラウザプロフィール配下の chrome.storage.sync に残り、上書きされるか、ブラウザ提供元のアカウント管理から削除されるまで保持されます。同期をOFFにすると、その端末からの同期は止まります。",
+    privacyHeader6: "6. 第三者提供",
+    privacyText6: "開発者がユーザーデータを第三者に提供することはありません。関与する外部サービスは、端末間同期を有効にした場合のブラウザ提供元の同期ストレージだけです。",
+    privacyHeader7: "7. ポリシーの変更",
+    privacyText7: "本ポリシーを変更する場合は、最終更新日を改めて本ページに掲載します。",
+    privacyHeader8: "8. 問い合わせ",
+    privacyText8: "プライバシーに関するご質問は GitHub Issues へお願いします:",
     usageHeader1: "1. ターゲットの登録",
     usageText1:
       "サイドパネルを開き、「新規作成」または「タブのドメインで作成」をクリックします。名前とURLパターン（例: *google.com）を入力して、集約したいタブの条件を設定します。",

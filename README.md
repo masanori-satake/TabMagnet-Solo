@@ -1,9 +1,9 @@
 # TabMagnet-Solo - Smart Tab Manager & Domain Organizer
 
-[![version](https://img.shields.io/badge/version-1.26.8-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.26.9-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/lffgddghjafcjpfjdpknhfbonhnkdlmc?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/tabmagnet-solo/lffgddghjafcjpfjdpknhfbonhnkdlmc)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Privacy: Local by default](https://img.shields.io/badge/Privacy-Local%20by%20default-brightgreen)](#-privacy--security)
+[![Privacy: Local by default](https://img.shields.io/badge/Privacy-Local%20by%20default-brightgreen)](https://masanori-satake.github.io/TabMagnet-Solo/privacy.html)
 
 <p align="center">
   <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
