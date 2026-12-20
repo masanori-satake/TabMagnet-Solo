@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.26.9] - 2026-12-20
+
+### English
+
+- Rewrote the privacy policy page (`projects/web/privacy.html`) in the series-standard eight-section form (last updated 2026-12-20), keeping the existing EN/JA language switcher, and pointed the README privacy badge at the published URL. The previous text said data is never sent anywhere (Local-Only), which did not mention the opt-in device sync; the new text states the actual behaviour verified against the code: settings and group sets in `chrome.storage.local` by default, `chrome.storage.sync` only when device sync is explicitly enabled (off by default), tab URLs and group titles read in memory only to gather tabs, and no external requests. No functional change, and no store submission for this version.
+
+### 日本語
+
+- プライバシーポリシーページ（`projects/web/privacy.html`）をシリーズ標準の8節構成（最終更新日2026-12-20）に書き換えました。既存のEN/JA言語切替はそのまま活かし、READMEのプライバシーバッヂは公開URLへ向けました。従来の文は「外部送信は一切なし（Local-Only）」で、任意の端末間同期に触れていませんでした。新文は実コードで裏を取った実態どおりで、標準では設定とグループセットを `chrome.storage.local` に保存し、端末間同期を明示的に有効にした場合のみ（初期OFF）`chrome.storage.sync` にも保存すること、タブのURLやグループ名は集約のためにメモリ上でのみ読むこと、外部通信がないことを明記しています。機能の変更はなく、この版はストアへ提出しません。
+
 ## [1.26.8] - 2026-12-09
 
 ### English
