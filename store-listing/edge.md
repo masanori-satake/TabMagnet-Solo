@@ -24,7 +24,7 @@ TabMagnet-Solo - ドメイン・URLでタブを自動集約・整理
 
 複数ウィンドウに散らかったタブを、磁石のように引き寄せて整理する拡張機能です。
 
-ドメインや URL パターンをターゲットとして登録しておくと、すべてのウィンドウから一致するタブを現在のウィンドウへ集め、タブグループにまとめます。Jira、Slack、GitHub、社内ツールなど、同じサイトのタブがあちこちに散らばって探し回る時間をなくします。
+ドメインや URL パターンをターゲットとして登録しておくと、すべてのウィンドウから一致するタブを現在のウィンドウへ集め、タブグループにまとめます。同じサイトのタブがあちこちに散らばって探し回る時間をなくします。
 
 主な機能:
 
@@ -56,7 +56,7 @@ Gather tabs by domain/URL into one window & group in 1 click. Local by default (
 
 A tab manager that pulls scattered tabs together like a magnet.
 
-Register domains or URL patterns as targets, and TabMagnet-Solo gathers matching tabs from every window into your current window and organises them into tab groups. No more hunting for the same site — Jira, Slack, GitHub, internal tools — across a dozen windows.
+Register domains or URL patterns as targets, and TabMagnet-Solo gathers matching tabs from every window into your current window and organises them into tab groups. No more hunting for the same site across a dozen windows.
 
 Key features:
 
